@@ -56,28 +56,28 @@ GitCommit: 269a02de62fd411a7ac82ee6ae4b77b855fd5a3f
 GitFetch: refs/tags/v8.6.9
 Directory: alpine
 
-Tags: 8.4.9, 8.4, 8.4.9-trixie, 8.4-trixie
+Tags: 8.4.10, 8.4, 8.4.10-trixie, 8.4-trixie
 Architectures: amd64, arm32v5, arm32v7, arm64v8, i386, riscv64, ppc64le, s390x
-GitCommit: 3d71ea25f4f2e37dd670fbe16daa044c77d3e431
-GitFetch: refs/tags/v8.4.9
+GitCommit: 3dbecc5265ed25485c7abdcc9dee7be5fd793127
+GitFetch: refs/tags/v8.4.10
 Directory: debian
 
-Tags: 8.4.9-alpine, 8.4-alpine, 8.4.9-alpine3.22, 8.4-alpine3.22, 8-alpine3.22, alpine3.22
+Tags: 8.4.10-alpine, 8.4-alpine, 8.4.10-alpine3.22, 8.4-alpine3.22, 8-alpine3.22, alpine3.22
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 3d71ea25f4f2e37dd670fbe16daa044c77d3e431
-GitFetch: refs/tags/v8.4.9
+GitCommit: 3dbecc5265ed25485c7abdcc9dee7be5fd793127
+GitFetch: refs/tags/v8.4.10
 Directory: alpine
 
-Tags: 8.2.12, 8.2, 8.2.12-bookworm, 8.2-bookworm, 8-bookworm, bookworm
+Tags: 8.2.13, 8.2, 8.2.13-bookworm, 8.2-bookworm, 8-bookworm, bookworm
 Architectures: amd64, arm32v7, arm64v8, i386, ppc64le
-GitCommit: 6c215704db92ba5b6e2d79656b0e41aa9382a259
-GitFetch: refs/tags/v8.2.12
+GitCommit: 5957de048ebc5574b2ab20b2a87f835c2bcb8fa1
+GitFetch: refs/tags/v8.2.13
 Directory: debian
 
-Tags: 8.2.12-alpine, 8.2-alpine, 8.2.12-alpine3.22, 8.2-alpine3.22
+Tags: 8.2.13-alpine, 8.2-alpine, 8.2.13-alpine3.22, 8.2-alpine3.22
 Architectures: amd64, arm32v6, arm32v7, arm64v8, i386, ppc64le, riscv64, s390x
-GitCommit: 6c215704db92ba5b6e2d79656b0e41aa9382a259
-GitFetch: refs/tags/v8.2.12
+GitCommit: 5957de048ebc5574b2ab20b2a87f835c2bcb8fa1
+GitFetch: refs/tags/v8.2.13
 Directory: alpine
 
 Tags: 7.4.12, 7.4, 7, 7.4.12-bookworm, 7.4-bookworm, 7-bookworm
